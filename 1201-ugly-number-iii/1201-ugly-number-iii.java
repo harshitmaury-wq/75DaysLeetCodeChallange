@@ -3,7 +3,7 @@ class Solution {
 
     
         long s = 1 ;
-        long e = 100000000000000L ;
+        long e = 1000000000000L ;
         long ans = -1 ; 
         while(s <= e) {
             long mid = s + (e- s) / 2 ;
