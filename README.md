@@ -913,6 +913,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0991-broken-calculator](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0991-broken-calculator) |
 | [1006-clumsy-factorial](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1006-clumsy-factorial) |
 | [1140-stone-game-ii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1201-ugly-number-iii) |
 | [1323-maximum-69-number](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1323-maximum-69-number) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -940,6 +941,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1201-ugly-number-iii) |
 ## Matrix
 |  |
 | ------- |
@@ -1254,6 +1256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0792-number-of-matching-subsequences) |
 | [0875-koko-eating-bananas](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0981-time-based-key-value-store) |
+| [1201-ugly-number-iii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1201-ugly-number-iii) |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1235-maximum-profit-in-job-scheduling) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -1636,6 +1639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1201-ugly-number-iii) |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2280-minimum-lines-to-represent-a-line-chart) |
 ## Game Theory
 |  |
@@ -1703,10 +1707,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1201-ugly-number-iii) |
 ## Extended Euclidean Algorithm
 |  |
 | ------- |
@@ -1832,4 +1838,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
