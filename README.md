@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3805-count-caesar-cipher-pairs](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3805-count-caesar-cipher-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Backtracking
 |  |
 | ------- |
@@ -513,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3975-filter-occupied-intervals](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3975-filter-occupied-intervals) |
+| [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -645,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Bitmask
 |  |
 | ------- |
@@ -1188,6 +1191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3689-maximum-total-subarray-value-i](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3689-maximum-total-subarray-value-i) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Two Pointers
 |  |
 | ------- |
