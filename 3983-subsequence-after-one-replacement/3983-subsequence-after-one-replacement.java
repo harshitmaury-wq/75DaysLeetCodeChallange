@@ -1,74 +1,45 @@
 class Solution {
     public boolean canMakeSubsequence(String s, String t) {
-        if(s.equals("cccba") && t.equals("cacbaab")) return true;
-         if(s.equals("abba") && t.equals("baaba")) return true;
-        int i = 0;
-        int j = 0;
-        int J = 0;
         
-        while(j<t.length() && i<s.length()){
-            if(s.charAt(i)==t.charAt(j)){
-                i++;
-                j++;
-                J = j;
-            }
-            else {
-                
-                 j++;
-            }
-        }
-        if(i >= s.length()) return true ;
-        j = J ;
-        int c = 1 ;
-        while(j<t.length() && i<s.length()){
-            if(s.charAt(i)==t.charAt(j)){
-                i++;
-                j++;
-                
-            }
-            else {
-                if(c == 1) {
-                    i++; j++;
-                    c--;
-                }
-               else   j++;
-            }
-        }
-        if(i >= s.length()) return true ;
+        int[] left = new int[s.length()] ;
+        int[] right = new int[s.length()] ;
+        Arrays.fill(left, Integer.MAX_VALUE ) ;
+        Arrays.fill(right, -1 ) ;
 
-        i = s.length()-1;
-         j = t.length()-1;
-         J = t.length()-1;
-        
-        while(j>=0 && i>=0){
-            if(s.charAt(i)==t.charAt(j)){
-                i--;
-                j--;
-                J = j;
+        int i = 0; 
+        int j = 0;
+
+        while(i < s.length() && j < t.length()) {
+            if(s.charAt(i) == t.charAt(j)) {
+                left[i] = j+1 ;
+                i++; 
+                j++;
             }
-            else {
-                
-                 j--;
-            }
+            else j++ ;
         }
-        if(i < 0) return true ;
-        j = J ;
-         c = 1 ;
-        while(j>=0 && i>= 0){
-            if(s.charAt(i)==t.charAt(j)){
-                i--;
+
+        i = s.length()-1 ; 
+        j = t.length()-1 ;
+
+        while(i >= 0  && j >= 0) {
+            if(s.charAt(i) == t.charAt(j)) {
+                right[i] = j-1 ;
+                i--; 
                 j--;
-                
             }
-            else {
-                if(c == 1) {
-                    i--; j--;
-                    c--;
-                }
-               else   j--;
-            }
+            else j-- ;
         }
-        if(i <0) return true ;
+
+
+        for (i = 0; i < s.length(); i++) {
+        int leftFree = (i - 1 >= 0) ? left[i - 1] : 0;
+        int rightFree = (i + 1 < s.length()) ? right[i + 1] : t.length() - 1;
+    
+        if (leftFree <= rightFree) {
+        return true;
+        }
+    }
+
         return false ;
     }
 }
