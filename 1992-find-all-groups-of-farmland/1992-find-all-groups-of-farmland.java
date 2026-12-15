@@ -11,9 +11,9 @@ class Solution {
         for(int i = 0; i<land.length; i++) {
             for(int j = 0; j<land[0].length; j++) {
                 if(vis[i][j] == 0 && land[i][j] == 1) {
-                    int ni = i;
-                    while(ni < land.length && land[ni][j]==1) ni++;
-                    int[] arr = bfs(land,vis,i,j, ni-1 , j) ;
+                   
+                    
+                    int[] arr = bfs(land,vis,i,j) ;
                    
                     list.add(new int[]{i,j,arr[0],arr[1]}) ;
                 }
@@ -27,7 +27,7 @@ class Solution {
         
     }
 
-    int[] bfs (int[][] land, int[][]vis, int x, int y, int rx, int ry) {
+    int[] bfs (int[][] land, int[][]vis, int x, int y) {
         Queue<int[]> q = new LinkedList<>() ;
 
         vis[x][y] = 1 ;
@@ -44,7 +44,7 @@ class Solution {
             for(int i = 0; i<4; i++) {
                 int nx = t[0] + dx[i] ;
                 int ny = t[1] + dy[i] ;
-                if(nx < land.length && ny < land[0].length && nx>=0 && ny >=0 && vis[nx][ny] == 0 && land[nx][ny]==1 && nx<=rx && ny >= ry) {
+                if(nx < land.length && ny < land[0].length && nx>=0 && ny >=0 && vis[nx][ny] == 0 && land[nx][ny]==1) {
                     vis[nx][ny] = 1 ;
                     if(nx >= r && ny >= c) {r = nx; c = ny ;}
                     q.add(new int[]{nx, ny}) ;
