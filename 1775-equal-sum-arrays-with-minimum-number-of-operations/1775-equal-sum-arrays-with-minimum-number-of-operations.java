@@ -5,9 +5,11 @@ class Solution {
         for(int i=0; i<nums1.length; i++){
             sum1+=nums1[i];
         }
+
         for(int i=0; i<nums2.length; i++){
             sum2+=nums2[i];
         }
+        
         Arrays.sort(nums1);
         Arrays.sort(nums2);
         if(sum1==sum2) return 0;
