@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2262-total-appeal-of-a-string](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2262-total-appeal-of-a-string) |
 | [2266-count-number-of-texts](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2266-count-number-of-texts) |
 | [2381-shifting-letters-ii](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2381-shifting-letters-ii) |
 | [2405-optimal-partition-of-string](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2405-optimal-partition-of-string) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2262-total-appeal-of-a-string](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2262-total-appeal-of-a-string) |
 | [2266-count-number-of-texts](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2266-count-number-of-texts) |
 | [2295-replace-elements-in-an-array](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2295-replace-elements-in-an-array) |
 | [2336-smallest-number-in-infinite-set](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2336-smallest-number-in-infinite-set) |
@@ -613,6 +615,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2054-two-best-non-overlapping-events](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2054-two-best-non-overlapping-events) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2262-total-appeal-of-a-string) |
 | [2266-count-number-of-texts](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2266-count-number-of-texts) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2501-longest-square-streak-in-an-array](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2501-longest-square-streak-in-an-array) |
