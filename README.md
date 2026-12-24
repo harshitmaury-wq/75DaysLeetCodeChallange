@@ -926,6 +926,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0365-water-and-jug-problem) |
 | [0368-largest-divisible-subset](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0371-sum-of-two-integers) |
@@ -1714,6 +1715,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/0319-bulb-switcher) |
 | [2425-bitwise-xor-of-all-pairings](https://github.com/harshitmaury-wq/75DaysLeetCodeChallange/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Monotonic Queue
 |  |
