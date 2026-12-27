@@ -1,31 +1,29 @@
 class Solution {
     public int characterReplacement(String s, int k) {
-        int j = 0; 
-        int i = 0;
-        int maxlen = 0;
         
-        int maxoccur = 0;
+        int max = 0 ;
+        int ans = 1; 
+        int i = 0; 
+        int j = 0; 
         int[] arr = new int[26] ;
 
-        while(j < s.length()) {
-            arr[s.charAt(j) - 'A'] ++;
 
-            maxoccur = Math.max(maxoccur, arr[s.charAt(j) - 'A']) ;
+        while(j<s.length()) {
+            char c = s.charAt(j) ;
+            arr[c-'A'] ++;
 
-            int window = j - i + 1 ;
+            max = Math.max(max, arr[c-'A']) ;
 
-            while(i < s.length() && window - maxoccur > k) {
-                arr[s.charAt(i) - 'A'] -- ;
-                i++ ;
-
-                for(int x : arr) maxoccur = Math.max(maxoccur, x) ;
-
-                window = j - i + 1 ;
+            if(j-i+1 - max > k){
+                arr[s.charAt(i)-'A'] -- ;
+                i++;
+                max = 0;
             }
-            maxlen = Math.max(maxlen, window) ;
+
+            ans = Math.max(ans, j-i+1) ;
             j++ ;
         }
 
-        return maxlen ;
+        return ans ;
     }
 }
