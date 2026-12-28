@@ -1,31 +1,36 @@
 class Solution {
     public int minLights(int[] lights) {
-        int[] arr = new int[lights.length ];
-        for(int i = 0; i<arr.length; i++){
-            arr[i] = 0;
-        }
-        for(int i = 0; i<lights.length; i++){
-            if(lights[i] != 0) {
-                arr[Math.max(i-lights[i],0)] += lights[i] ;
-                int t = i+lights[i]+1 ;
-                if(t<= lights.length-1) arr[t] += -1*lights[i] ;
-            }
-        }
-        for(int i = 1; i<lights.length; i++) arr[i] = arr[i] + arr[i-1] ;
+        int[] arr = new int[lights.length] ;
 
-        int c = 0;
-        int i = 0;
-        while(i<lights.length){
-            if(arr[i] == 0) {
-            int count = 0;
-            while(i<lights.length && arr[i]==0){
-                count++;
-                i++;
-            }
-             c += (int)Math.ceil(count/(3+0.0)) ;
-            }
-           else i++ ;
+        for(int i =0 ; i<lights.length; i++) {
+            if(lights[i] ==0) continue ;
+
+            int l =  i-lights[i] ;
+            int r = i + lights[i] ;
+
+            arr[l < 0 ? 0 : l] += 1 ;
+            if(r+1 < lights.length) arr[r+1] += -1 ; 
         }
-        return c ;
+
+        for(int i = 1; i<arr.length; i++) {
+            arr[i] = arr[i] += arr[i-1] ;
+        }
+
+        int n = 0;
+
+        int i = 0;
+
+        while(i < arr.length) {
+            if(arr[i] == 0) {
+                n++ ;
+                i+=3 ;
+            }
+
+            else {
+                i++ ;
+            }
+        }
+
+        return n;
     }
 }
